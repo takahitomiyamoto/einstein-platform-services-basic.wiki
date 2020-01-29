@@ -1,4 +1,4 @@
-# Home
-# Prerequisite
-# Einstein Language
-# Einstein Vision
+* Home
+* Prerequisite
+* Einstein Language
+* Einstein Vision
