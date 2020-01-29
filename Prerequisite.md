@@ -34,5 +34,17 @@ heroku create
 ## Einstein アドオンを追加する
 
 ```sh
-heroku addons:attach -a einsteindemo
+heroku addons:create einstein-vision:starter -a einsteindemo
+```
+
+## Account ID を取得する
+
+```sh
+heroku config:get EINSTEIN_VISION_ACCOUNT_ID -a einsteindemo
+```
+
+## 秘密鍵 を取得する
+
+```sh
+heroku config:get EINSTEIN_VISION_PRIVATE_KEY -a einsteindemo
 ```
