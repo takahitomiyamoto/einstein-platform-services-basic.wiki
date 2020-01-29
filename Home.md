@@ -1,3 +1,3 @@
 Welcome to the einstein-platform-services-basic wiki!
 
-- [Prerequisite]()
+- [Prerequisite](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Prerequisite)
