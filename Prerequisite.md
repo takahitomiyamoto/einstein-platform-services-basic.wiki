@@ -27,4 +27,12 @@ heroku login
 heroku create
 ```
 
-ランダムな名前で作成されるのでメモしておきましょう。便宜的に **_einsteindemo_** と呼ぶことにします。
+アプリケーション名はランダムな文字列で作成されるのでメモしておきましょう。以降、便宜的に **_einsteindemo_** と呼ぶことにします。
+
+:coffee: https://**_einsteindemo_**.herokuapp.com/
+
+## Einstein アドオンを追加する
+
+```sh
+heroku addons:attach -a einsteindemo
+```
