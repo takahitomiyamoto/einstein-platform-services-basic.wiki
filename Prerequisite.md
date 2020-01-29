@@ -14,3 +14,17 @@
 heroku update
 heroku -v
 ```
+
+## Heroku にログインする
+
+```sh
+heroku login
+```
+
+## Heroku アプリケーションを作る
+
+```sh
+heroku create
+```
+
+ランダムな名前で作成されるのでメモしておきましょう。便宜的に **_einsteindemo_** と呼ぶことにします。
