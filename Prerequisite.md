@@ -29,7 +29,7 @@ heroku create
 
 アプリケーション名はランダムな文字列で作成されるのでメモしておきましょう。以降、便宜的に **_einsteindemo_** と呼ぶことにします。
 
-:coffee: https://**_einsteindemo_**.herokuapp.com/
+:coffee: 例 :coffee: https://**_einsteindemo_**.herokuapp.com/
 
 ## Einstein アドオンを追加する
 
