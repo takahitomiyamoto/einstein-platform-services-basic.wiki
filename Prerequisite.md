@@ -7,7 +7,7 @@ Einstein Platform Services の API をコールするためには、トークン
 
 コマンドラインから Heroku に対していろいろな操作をしたいので、まずはじめにインストールします。
 
-- [https://devcenter.heroku.com/articles/heroku-cli#download-and-install](https://devcenter.heroku.com/articles/heroku-cli#download-and-install)
+> [https://devcenter.heroku.com/articles/heroku-cli#download-and-install](https://devcenter.heroku.com/articles/heroku-cli#download-and-install)
 
 ### インストール確認
 
@@ -20,7 +20,7 @@ heroku -v
 
 メールアドレス 1 個につき Heroku アカウントは 1 個ですので、今回はフリーメールを利用することを推奨します。
 
-- [https://signup.heroku.com](https://signup.heroku.com)
+> [https://signup.heroku.com](https://signup.heroku.com)
 
 ## Heroku アプリケーションを作る
 
@@ -32,7 +32,7 @@ heroku create
 生成されるアプリケーション名はランダムな文字列で作成されるのでメモしておきましょう。
 以降、便宜的に **_einsteindemo_** と呼ぶことにします。
 
-:coffee: 【例】 https://**_einsteindemo_**.herokuapp.com/
+> 【例】 https://**_einsteindemo_**.herokuapp.com/
 
 ## Einstein アドオンを追加する
 
