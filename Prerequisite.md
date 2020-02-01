@@ -5,6 +5,8 @@ Einstein Platform Services の API をコールするためには、トークン
 
 ## Herokuk CLI をインストールする
 
+コマンドラインから Heroku に対していろいろな操作をしたいので、まずはじめにインストールします。
+
 - [https://devcenter.heroku.com/articles/heroku-cli#download-and-install](https://devcenter.heroku.com/articles/heroku-cli#download-and-install)
 
 ### インストール確認
