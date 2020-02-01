@@ -9,6 +9,6 @@
 
 :point_left:
 [前に戻る](https://takahitomiyamoto.github.io/einstein-platform-services-basic/)
-|
+:cloud:
 [次に進む](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Prerequisite)
 :point_right:

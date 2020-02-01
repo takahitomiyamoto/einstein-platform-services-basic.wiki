@@ -77,6 +77,6 @@ heroku config:get EINSTEIN_VISION_PRIVATE_KEY -a einsteindemo
 
 :point_left:
 [前に戻る](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki)
-|
+:cloud:
 [次に進む](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Einstein-Language)
 :point_right:
