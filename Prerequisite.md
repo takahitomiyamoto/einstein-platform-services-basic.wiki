@@ -1,8 +1,7 @@
 # 事前準備
 
-## Heroku アカウントを取得する
-
-- [https://signup.heroku.com](https://signup.heroku.com)
+Einstein Platform Services の API をコールするためには、トークンが必要となります。
+今回は、Heroku を上手に利用して簡単にトークンを取得するための方法を覚えましょう。
 
 ## Herokuk CLI をインストールする
 
@@ -15,19 +14,21 @@ heroku update
 heroku -v
 ```
 
-## Heroku にログインする
+## Heroku アカウントを取得する
 
-```sh
-heroku login
-```
+メールアドレス 1 個につき Heroku アカウントは 1 個ですので、今回はフリーメールを利用することを推奨します。
+
+- [https://signup.heroku.com](https://signup.heroku.com)
 
 ## Heroku アプリケーションを作る
 
 ```sh
+heroku login
 heroku create
 ```
 
-アプリケーション名はランダムな文字列で作成されるのでメモしておきましょう。以降、便宜的に **_einsteindemo_** と呼ぶことにします。
+生成されるアプリケーション名はランダムな文字列で作成されるのでメモしておきましょう。
+以降、便宜的に **_einsteindemo_** と呼ぶことにします。
 
 :coffee: 【例】 https://**_einsteindemo_**.herokuapp.com/
 
@@ -37,7 +38,7 @@ heroku create
 heroku addons:create einstein-vision:starter -a einsteindemo
 ```
 
-### Account ID を取得する
+## Account ID を取得する
 
 ```sh
 heroku config:get EINSTEIN_VISION_ACCOUNT_ID -a einsteindemo
@@ -45,7 +46,7 @@ heroku config:get EINSTEIN_VISION_ACCOUNT_ID -a einsteindemo
 
 あとで使うのでメモしておいてください。
 
-### 非公開鍵を取得する
+## 非公開鍵を取得する
 
 ```sh
 heroku config:get EINSTEIN_VISION_PRIVATE_KEY -a einsteindemo
@@ -53,7 +54,7 @@ heroku config:get EINSTEIN_VISION_PRIVATE_KEY -a einsteindemo
 
 あとで使うのでメモしておいてください。
 
-### トークンを取得する
+## トークンを取得する
 
 - https://api.einstein.ai/token
 
@@ -66,3 +67,11 @@ heroku config:get EINSTEIN_VISION_PRIVATE_KEY -a einsteindemo
 | Expiration in minutes | 120                 |
 
 あとで使うのでメモしておいてください。
+
+---
+
+:point_left:
+[前に戻る](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki)
+|
+[次に進む](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Einstein-Language)
+:point_right:
