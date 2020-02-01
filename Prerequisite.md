@@ -57,7 +57,7 @@ heroku config:get EINSTEIN_VISION_PRIVATE_KEY -a einsteindemo
 
 - https://api.einstein.ai/token
 
-以下の情報を入力して [GET TOKEN] ボタンをクリックしてください。
+以下の情報を入力して **GET TOKEN** ボタンをクリックしてください。
 
 | 項目                  | 値                  |
 | :-------------------- | :------------------ |
