@@ -7,7 +7,7 @@
 ---
 
 :point_left:
-[前に戻る](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Prerequisite)
+[前に戻る](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Einstein-Language)
 :cloud:
 [次に進む](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Einstein-Vision-Lv1)
 :point_right:
