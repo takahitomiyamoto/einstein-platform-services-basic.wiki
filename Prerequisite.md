@@ -46,6 +46,7 @@ heroku addons:create einstein-vision:starter -a einsteindemo
 heroku config:get EINSTEIN_VISION_ACCOUNT_ID -a einsteindemo
 ```
 
+メールアドレス形式のものが Account ID です。
 あとで使うのでメモしておいてください。
 
 ## 非公開鍵を取得する
@@ -54,6 +55,7 @@ heroku config:get EINSTEIN_VISION_ACCOUNT_ID -a einsteindemo
 heroku config:get EINSTEIN_VISION_PRIVATE_KEY -a einsteindemo
 ```
 
+**-----BEGIN RSA PRIVATE KEY-----** から **-----END RSA PRIVATE KEY-----** までが非公開鍵です。
 あとで使うのでメモしておいてください。
 
 ## トークンを取得する
@@ -68,6 +70,7 @@ heroku config:get EINSTEIN_VISION_PRIVATE_KEY -a einsteindemo
 | Private key           | 取得した非公開鍵    |
 | Expiration in minutes | 120                 |
 
+有効期限付きのトークンが生成されました。
 あとで使うのでメモしておいてください。
 
 ---
