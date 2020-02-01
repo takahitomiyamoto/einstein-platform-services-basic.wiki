@@ -1,5 +1,8 @@
 # 事前準備
 
+- [Heroku](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Prerequisite-Heroku)
+- [Salesforce](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Prerequisite-Salesforce)
+
 Einstein Platform Services の API をコールするためには、トークンが必要となります。
 今回は、Heroku を上手に利用して簡単にトークンを取得するための方法を覚えましょう。
 
