@@ -55,7 +55,7 @@ heroku config:get EINSTEIN_VISION_ACCOUNT_ID -a einsteindemo
 heroku config:get EINSTEIN_VISION_PRIVATE_KEY -a einsteindemo
 ```
 
-**-----BEGIN RSA PRIVATE KEY-----** から **-----END RSA PRIVATE KEY-----** までが非公開鍵です。
+**-----BEGIN RSA PRIVATE KEY-----** から **-----END RSA PRIVATE KEY-----** まで丸ごと非公開鍵です。
 あとで使うのでメモしておいてください。
 
 ## トークンを取得する
