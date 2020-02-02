@@ -1,8 +1,8 @@
 # Einstein Language
 
-- [Lv. 1](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Einstein-Language-Lv1)
-- [Lv. 2](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Einstein-Language-Lv2)
-- [Lv. 3](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Einstein-Language-Lv3)
+- [Lv. 1](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Einstein-Language-Lv1) Einstein Sentiment API を試してみよう
+- [Lv. 2](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Einstein-Language-Lv2) Eistein Intent API を試してみよう
+- [Lv. 3](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Einstein-Language-Lv3) Deep Dive
 
 ---
 
