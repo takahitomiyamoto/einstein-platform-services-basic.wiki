@@ -3,7 +3,6 @@
 ## Developer edition 環境を入手する
 
 Salesforce の無料の開発環境を入手しましょう。
-すでに持っている場合は、次のセクションへ。
 
 1. Google Chrome または Firefox を開く。（Internet Explorer は非推奨）
 1. [https://developer.salesforce.com/signup](https://developer.salesforce.com/signup) へアクセスする。
@@ -16,6 +15,16 @@ Salesforce の無料の開発環境を入手しましょう。
 1. 「言語のデフォルト値」を "英語" に変更して「保存」をクリックする。
 
 ## DevHub を有効化する
+
+Scratch 組織を利用したいので、Dev Hub 機能を有効化しましょう。
+
+1. 左のペインで、「Development (開発)」 > 「Dev Hub」をクリックする。
+1. [Enable Dev Hub] を有効化する。
+   > 一度有効化すると元に戻せません。
+
+## Salesforce CLI をインストールする
+
+> https://developer.salesforce.com/docs/atlas.ja-jp.sfdx_setup.meta/sfdx_setup/sfdx_setup_install_cli.htm
 
 ## install my app
 
