@@ -2,7 +2,8 @@
 
 Einstein Playground で Einstein Sentiment API を試してみましょう。
 
-1. [Einstein Platform] アプリケーション > [Playground] タブ > [Sentiment] タブ > [2. Prediction] タブをクリックする。
+1. [Einstein Platform] アプリケーション > [Playground] タブをクリックする。
+1. [Sentiment] タブ > [2. Prediction] タブをクリックする。
 1. [Pick a Model:] ではデフォルトのままとする。
 1. [Text:] に "Hello, World!!" と入力する。
 1. [Send] ボタンをクリックする。
