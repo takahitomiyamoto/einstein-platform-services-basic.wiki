@@ -16,19 +16,13 @@ Salesforce の無料の開発環境を入手しましょう。
 
 ## Salesforce DX を設定する
 
-次の Trailhead モジュールを参考にしてください。
+所定の Trailhead モジュールを参考に、次の設定を完了してください。
+
+- Dev Hub の有効化
+- CLI のインストール
+- Dev Hub へのログイン
 
 > https://trailhead.salesforce.com/ja/content/learn/modules/sfdx_app_dev/sfdx_app_dev_setup_dx
-
-Scratch 組織を利用したいので、Dev Hub 機能を有効化しましょう。
-
-> [組織での Dev Hub の有効化](https://developer.salesforce.com/docs/atlas.ja-jp.sfdx_setup.meta/sfdx_setup/sfdx_setup_enable_devhub.htm)
-
-## Salesforce CLI をインストールする
-
-> [Salesforce CLI のインストール](https://developer.salesforce.com/docs/atlas.ja-jp.sfdx_setup.meta/sfdx_setup/sfdx_setup_install_cli.htm)
-
-## Dev Hub に接続する
 
 ## install my app
 
