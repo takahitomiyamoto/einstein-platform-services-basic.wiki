@@ -56,7 +56,7 @@ heroku config:get EINSTEIN_VISION_PRIVATE_KEY -a einsteindemo
 ```
 
 **-----BEGIN RSA PRIVATE KEY-----** から **-----END RSA PRIVATE KEY-----** まで丸ごと非公開鍵です。
-あとで使うのでメモしておいてください。
+「einstein_platform.pem」という名前でテキストファイルに保存してください。
 
 ## トークンを取得する
 

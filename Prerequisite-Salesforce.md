@@ -61,6 +61,8 @@ echo "${INSTANCE_URL}/packagingSetupUI/ipLanding.app?apvId=${APP_ID}"
 1. [Continue] をクリックする。
 1. "Installation Complete!" のメッセージを確認し、[Done] をクリックする。
 
+## Account
+
 ---
 
 :point_left:
