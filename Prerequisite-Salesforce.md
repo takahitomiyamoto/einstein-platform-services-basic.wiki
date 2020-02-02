@@ -26,6 +26,8 @@ Salesforce の無料の開発環境を入手しましょう。
 
 ## Scratch 組織を作成する
 
+Scratch 組織を作成しましょう。ついでに追加されたカスタムアプリは後ほど使います。
+
 ```sh
 git clone https://github.com/takahitomiyamoto/einstein-platform-services.git
 cd einstein-platform-services
@@ -34,7 +36,7 @@ sfdx force:source:push -u EinsteinPlatformServices
 sfdx force:user:permset:assign -n Einstein_Platform_Services -u EinsteinPlatformServices
 ```
 
-## install Einstein Vision and Language Model Builder
+## Einstein Vision and Language Model Builder をインストールする
 
 - [Einstein Vision and Language Model Builder](https://appexchangejp.salesforce.com/appxListingDetail?listingId=a0N3A00000FR4PKUA1)
 
