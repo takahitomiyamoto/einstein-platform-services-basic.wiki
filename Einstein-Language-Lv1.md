@@ -11,7 +11,7 @@ Einstein Playground で Einstein Sentiment API を試してみましょう。
 1. [Send] ボタンをクリックする。
 1. [Response] を確認する。
 
-## 演習問題
+# 演習問題
 
 - positive が 90%以上になる文章を 5 個見つけてください。
 - negative が 90%以上になる文章を 5 個見つけてください。
