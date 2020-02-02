@@ -1,6 +1,18 @@
 # Einstein Sentiment API を試してみよう
 
-:construction: 工事中 :construction:
+Einstein Playground で Einstein Sentiment API を試してみましょう。
+
+1. [Einstein Platform] アプリケーション > [Playground] タブ > [Sentiment] タブ > [2. Prediction] タブをクリックする。
+1. [Pick a Model:] ではデフォルトのままとする。
+1. [Text:] に "Hello, World!!" と入力する。
+1. [Send] ボタンをクリックする。
+1. [Response] を確認する。
+
+## 演習問題
+
+- positive が 90%以上になる文章を 5 個見つけてください。
+- negative が 90%以上になる文章を 5 個見つけてください。
+- neutral が 90%以上になる文章を 5 個見つけてください。
 
 ---
 
