@@ -8,6 +8,8 @@
 
 # 特定のデータセットを取得する
 
+# 予測結果を取得する
+
 # 開発者ガイドで確認する
 
 そのほかの API については [開発者ガイド](https://metamind.readme.io/docs/intro-to-einstein-language) を参照しましょう。
