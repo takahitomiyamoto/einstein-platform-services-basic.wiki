@@ -43,7 +43,7 @@ sfdx force:org:open -u EinsteinPlatformServices
 
 ## Einstein Vision and Language Model Builder をインストールする
 
-AppExchange から次のアプリをインストールしましょう。
+Einstein Platform Services で利用する予測モデルを簡単に作成できるアプリを AppExchange から入手しましょう。
 
 - [Einstein Vision and Language Model Builder](https://appexchangejp.salesforce.com/appxListingDetail?listingId=a0N3A00000FR4PKUA1)
 
