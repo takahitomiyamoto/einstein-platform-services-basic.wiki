@@ -22,17 +22,16 @@ Salesforce の無料の開発環境を入手しましょう。
 - CLI のインストール
 - Dev Hub へのログイン
 
-> https://trailhead.salesforce.com/ja/content/learn/modules/sfdx_app_dev/sfdx_app_dev_setup_dx
+> [Salesforce DX の設定](https://trailhead.salesforce.com/ja/content/learn/modules/sfdx_app_dev/sfdx_app_dev_setup_dx)
 
-## install my app
+## Scratch 組織を作成する
 
 ```sh
-git clone https://github.com/takahitomiyamoto/einstein-platform-service.git
-cd einstein-platform-service
-sfdx force:org:create -s -a einsteinplatformservice -d 7 -f config/project-scratch-def.json
-sfdx force:source:push -u einsteinplatformservice
-sfdx force:user:permset:assign -n Einstein_Platform_Service -u einsteinplatformservice
-sfdx force:org:open -u einsteinplatformservice -p lightning/n/Einstein_Platform_Service
+git clone https://github.com/takahitomiyamoto/einstein-platform-services.git
+cd einstein-platform-services
+sfdx force:org:create -a EinsteinPlatformServices -d 7 -f config/project-scratch-def.json -s -v DevHub
+sfdx force:source:push -u EinsteinPlatformServices
+sfdx force:user:permset:assign -n Einstein_Platform_Services -u EinsteinPlatformServices
 ```
 
 ## install Einstein Vision and Language Model Builder
