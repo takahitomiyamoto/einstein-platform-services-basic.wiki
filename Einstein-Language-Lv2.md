@@ -1,6 +1,47 @@
 # Eistein Intent API を試してみよう
 
-:construction: 工事中 :construction:
+Einstein Playground で Einstein Intent API を試してみましょう。
+
+## モデルを作成する
+
+Einstein Intent API にはデフォルトのモデルが用意されていないので、自分で用意する必要があります。
+
+### データセットを作成する
+
+今回は、Scratch 組織にある既存のサンプルデータから作ってみましょう。
+
+1. [Einstein Platform] アプリケーション > [Language Model Builder] タブをクリックする。
+1. [Model Type] では **Intent** を選択する。
+1. [Select an Object] では **Case** を選択する。
+1. [What text field you want to classify?] では **Subject** を選択する。
+1. [ResWhere are the existing classifications? (picklist/boolean)] では **Case Type** を選択する。
+1. [Get File] ボタンをクリックする。
+1. バックアップのため [Download] ボタンをクリックする。
+1. [Create Dataset] ボタンをクリックする。
+
+### データセットを学習させる
+
+Einstein AI にデータセットを学習させることでモデルが完成します。
+
+1. [Einstein Platform] アプリケーション > [Playground] タブをクリックする。
+1. [Intent] タブ > [1. Dataset and Models] タブ > [Labels] タブをクリックする。
+1. [Train] ボタンをクリックする。
+1. [Models] タブをクリックする。
+1. 1 分ごとに [Refresh Models] ボタンをクリックしつつ、進捗が 100% になるまで待つ。
+
+## Hello, World!!
+
+1. [Intent] タブ > [2. Prediction] タブをクリックする。
+1. [Pick a Model:] では **Case_Type_by_Subject.csv model** を選択する。
+1. [Text:] に **Hello, World!!** と入力する。
+1. [Send] ボタンをクリックする。
+1. [Response] を確認する。
+
+## 演習問題
+
+- positive が 90%以上になる文章を 5 個見つけてください。
+- negative が 90%以上になる文章を 5 個見つけてください。
+- neutral が 90%以上になる文章を 5 個見つけてください。
 
 ---
 
