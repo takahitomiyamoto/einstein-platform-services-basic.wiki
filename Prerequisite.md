@@ -1,7 +1,7 @@
 # 事前準備
 
-- [Heroku](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Prerequisite-Heroku)
-- [Salesforce](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Prerequisite-Salesforce)
+1. [Heroku](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Prerequisite-Heroku) 側の設定を完了する。
+1. [Salesforce](https://github.com/takahitomiyamoto/einstein-platform-services-basic/wiki/Prerequisite-Salesforce) 側の設定を完了する。
 
 ---
 
