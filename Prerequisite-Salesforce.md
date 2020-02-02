@@ -14,17 +14,17 @@ Salesforce の無料の開発環境を入手しましょう。
 1. 「編集」をクリックする。
 1. 「言語のデフォルト値」を "英語" に変更して「保存」をクリックする。
 
-## DevHub を有効化する
+## Dev Hub を有効化する
 
 Scratch 組織を利用したいので、Dev Hub 機能を有効化しましょう。
 
-1. 左のペインで、「Development (開発)」 > 「Dev Hub」をクリックする。
-1. [Enable Dev Hub] を有効化する。
-   > 一度有効化すると元に戻せません。
+> [組織での Dev Hub の有効化](https://developer.salesforce.com/docs/atlas.ja-jp.sfdx_setup.meta/sfdx_setup/sfdx_setup_enable_devhub.htm)
 
 ## Salesforce CLI をインストールする
 
-> https://developer.salesforce.com/docs/atlas.ja-jp.sfdx_setup.meta/sfdx_setup/sfdx_setup_install_cli.htm
+> [Salesforce CLI のインストール](https://developer.salesforce.com/docs/atlas.ja-jp.sfdx_setup.meta/sfdx_setup/sfdx_setup_install_cli.htm)
+
+## Dev Hub に接続する
 
 ## install my app
 
