@@ -64,11 +64,11 @@ heroku config:get EINSTEIN_VISION_PRIVATE_KEY -a einsteindemo
 
 以下の情報を入力して **GET TOKEN** ボタンをクリックしてください。
 
-| 項目                  | 値                                       |
-| :-------------------- | :--------------------------------------- |
-| Email or Account ID   | 取得した Account ID                      |
-| Private key           | 取得した非公開鍵 (einstein_platform.pem) |
-| Expiration in minutes | 120                                      |
+| 項目                  | 値                                                                          |
+| :-------------------- | :-------------------------------------------------------------------------- |
+| Email or Account ID   | 取得した Account ID                                                         |
+| Private key           | 取得した非公開鍵 (einstein_platform.pem) ※[ファイルを選択] からアップロード |
+| Expiration in minutes | 120                                                                         |
 
 有効期限付きのトークンが生成されました。
 あとで使うのでメモしておいてください。
