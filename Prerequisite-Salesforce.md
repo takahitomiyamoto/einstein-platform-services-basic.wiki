@@ -14,7 +14,11 @@ Salesforce の無料の開発環境を入手しましょう。
 1. 「編集」をクリックする。
 1. 「言語のデフォルト値」を "英語" に変更して「保存」をクリックする。
 
-## Dev Hub を有効化する
+## Salesforce DX を設定する
+
+次の Trailhead モジュールを参考にしてください。
+
+> https://trailhead.salesforce.com/ja/content/learn/modules/sfdx_app_dev/sfdx_app_dev_setup_dx
 
 Scratch 組織を利用したいので、Dev Hub 機能を有効化しましょう。
 
