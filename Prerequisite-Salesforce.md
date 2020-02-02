@@ -37,6 +37,10 @@ sfdx force:user:permset:assign -n Einstein_Platform_Services -u EinsteinPlatform
 sfdx force:org:open -u EinsteinPlatformServices
 ```
 
+### Einstein Platform Service App
+
+![my app](https://raw.githubusercontent.com/takahitomiyamoto/einstein-platform-services-basic/master/asset/screenshot_app.png)
+
 ## Einstein Vision and Language Model Builder をインストールする
 
 AppExchange から次のアプリをインストールしましょう。
@@ -56,10 +60,6 @@ echo "${INSTANCE_URL}/packagingSetupUI/ipLanding.app?apvId=${APP_ID}"
 1. [Yes, grant access to these third-party web sites] をチェックする。
 1. [Continue] をクリックする。
 1. "Installation Complete!" のメッセージを確認し、[Done] をクリックする。
-
-# Einstein Platform Service App
-
-![my app](https://raw.githubusercontent.com/takahitomiyamoto/einstein-platform-services-basic/master/asset/screenshot_app.png)
 
 ---
 
