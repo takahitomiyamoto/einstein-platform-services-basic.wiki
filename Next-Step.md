@@ -1,5 +1,8 @@
 # Next Step
 
+Einstein Platform Services の世界に興味を持ちましたか？
+これからどんどん学んでいきましょう！
+
 ## Trailhead
 
 - [人工知能の基本](https://trailhead.salesforce.com/ja/content/learn/modules/ai_basics)
