@@ -61,7 +61,18 @@ echo "${INSTANCE_URL}/packagingSetupUI/ipLanding.app?apvId=${APP_ID}"
 1. [Continue] をクリックする。
 1. "Installation Complete!" のメッセージを確認し、[Done] をクリックする。
 
-## Account
+## Einstein Platform Services Account を設定する
+
+1. アプリケーションランチャーから[Einstein Playground]アプリを開く。
+1. [Einstein Admin] タブを開く。
+1. [Einstein Platform Account Settings] セクションで Account ID と非公開鍵を設定する。
+
+   | 項目        | 値                                       |
+   | :---------- | :--------------------------------------- |
+   | Email       | 取得した Account ID                      |
+   | Upload File | 取得した非公開鍵 (einstein_platform.pem) |
+
+1. [Save] をクリックする。
 
 ---
 
