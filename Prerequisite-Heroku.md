@@ -35,6 +35,11 @@ heroku login
 heroku create
 ```
 
+### ヒント
+
+Windows + Google Chrome の組み合わせだと `heroku login` のコマンドがうまく動作しない場合があります。
+その場合は、`heroku login -i` を利用します。
+
 生成されるアプリケーション名はランダムな文字列で作成されるのでメモしておきましょう。
 以降、便宜的に **_einsteindemo_** と呼ぶことにします。
 
