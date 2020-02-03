@@ -26,7 +26,7 @@ heroku -v
 
 たとえば Gmail アドレスであれば、エイリアスを利用すると便利です。
 
-- 【例】 taro.yamada **+heroku0207** @gmail.com
+- 【例】 taro.yamada`+heroku0207`@gmail.com
 
 ## Heroku アプリケーションを作る
 
@@ -35,15 +35,15 @@ heroku login
 heroku create
 ```
 
+生成されるアプリケーション名はランダムな文字列で作成されるのでメモしておきましょう。
+以降、便宜的に _`einsteindemo`_ と呼ぶことにします。
+
+> 【例】 https://_`einsteindemo`_.herokuapp.com/
+
 ### ヒント
 
 Windows + Google Chrome の組み合わせだと `heroku login` のコマンドがうまく動作しない場合があります。
 その場合は、`heroku login -i` を利用します。
-
-生成されるアプリケーション名はランダムな文字列で作成されるのでメモしておきましょう。
-以降、便宜的に **_einsteindemo_** と呼ぶことにします。
-
-> 【例】 https://**_einsteindemo_**.herokuapp.com/
 
 ## Einstein アドオンを追加する
 
