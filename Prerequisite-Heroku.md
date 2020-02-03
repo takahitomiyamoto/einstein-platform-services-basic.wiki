@@ -76,14 +76,14 @@ heroku config:get EINSTEIN_VISION_ACCOUNT_ID -a einsteindemo
 heroku config:get EINSTEIN_VISION_PRIVATE_KEY -a einsteindemo
 ```
 
-**-----BEGIN RSA PRIVATE KEY-----** から **-----END RSA PRIVATE KEY-----** まで丸ごと非公開鍵です。
+`-----BEGIN RSA PRIVATE KEY-----` から `-----END RSA PRIVATE KEY-----` まで丸ごと非公開鍵です。
 「einstein_platform.pem」という名前でテキストファイルに保存してください。
 
 ## トークンを取得する
 
 > https://api.einstein.ai/token
 
-以下の情報を入力して **GET TOKEN** ボタンをクリックしてください。
+以下の情報を入力して `GET TOKEN` ボタンをクリックしてください。
 
 | 項目                  | 値                                                                          |
 | :-------------------- | :-------------------------------------------------------------------------- |

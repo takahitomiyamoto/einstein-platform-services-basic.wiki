@@ -11,10 +11,10 @@ Einstein Intent API にはデフォルトのモデルが用意されていない
 今回は、Scratch 組織にある既存のサンプルデータから作ってみましょう。
 
 1. [Einstein Platform] アプリケーション > [Language Model Builder] タブをクリックする。
-1. [Model Type] では **Intent** を選択する。
-1. [Select an Object] では **Case** を選択する。
-1. [What text field you want to classify?] では **Subject** を選択する。
-1. [ResWhere are the existing classifications? (picklist/boolean)] では **Case Type** を選択する。
+1. [Model Type] では `Intent` を選択する。
+1. [Select an Object] では `Case` を選択する。
+1. [What text field you want to classify?] では `Subject` を選択する。
+1. [ResWhere are the existing classifications? (picklist/boolean)] では `Case Type` を選択する。
 1. [Get File] ボタンをクリックする。
 1. バックアップのため [Download] ボタンをクリックする。
 1. [Create Dataset] ボタンをクリックする。
@@ -32,8 +32,8 @@ Einstein AI にデータセットを学習させることでモデルが完成�
 ## Hello, World!!
 
 1. [Intent] タブ > [2. Prediction] タブをクリックする。
-1. [Pick a Model:] では **Case_Type_by_Subject.csv model** を選択する。
-1. [Text:] に **Hello, World!!** と入力する。
+1. [Pick a Model:] では `Case_Type_by_Subject.csv model` を選択する。
+1. [Text:] に `Hello, World!!` と入力する。
 1. [Send] ボタンをクリックする。
 1. [Response] を確認する。
 
