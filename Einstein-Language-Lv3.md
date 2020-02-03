@@ -4,21 +4,42 @@
 実際に裏でどんな API が実行されているのかは隠蔽された状態でした。
 今後、Einstein Platform Services を利用したカスタムアプリケーションを開発するためにも具体的な例をいくつか理解しましょう。
 
-## データセットの一覧を取得する
+## 開発者ガイド
 
-## 特定のデータセットを取得する
-
-## 予測結果を取得する
-
-## 開発者ガイドで確認する
-
-そのほかの API については [開発者ガイド](https://metamind.readme.io/docs/intro-to-einstein-language) を参照しましょう。
+API の仕様は [開発者ガイド](https://metamind.readme.io/docs/intro-to-einstein-language) を参照しましょう。
 カスタムアプリケーションを開発するためには、このドキュメントを辞書的に使いこなせるようになる必要があります。
+今回はその一部を抜粋してみます。
+
+### データセットの一覧を取得する
+
+```sh
+curl -X GET -H "Authorization: Bearer <TOKEN>" -H "Cache-Control: no-cache" https://api.einstein.ai/v2/language/datasets
+```
+
+> https://metamind.readme.io/docs/get-all-lang-datasets
+
+### 特定のデータセットを取得する
+
+```sh
+curl -X GET -H "Authorization: Bearer <TOKEN>" -H "Cache-Control: no-cache" https://api.einstein.ai/v2/language/datasets/<DATASET_ID>
+```
+
+> https://metamind.readme.io/docs/get-a-lang-dataset
+
+### 予測結果を取得する
+
+```sh
+curl -X POST -H "Authorization: Bearer <TOKEN>" -H "Cache-Control: no-cache" -H "Content-Type: multipart/form-data" -F "modelId=<MODEL_ID>" -F "document=I can't tell you how much fun it was" https://api.einstein.ai/v2/language/sentiment
+```
+
+> https://metamind.readme.io/docs/prediction-sentiment
 
 # 演習問題
 
-- 開発者ガイドから好きな API を選び、コマンドラインから実行して結果を確認してみましょう。
-- Scratch 組織を作成した際に追加したカスタムアプリ `Einstein Platform Services` から同じ API を実行してみましょう。
+- 上記の API をコマンドラインから実行して結果を確認してみましょう。
+  - <TOKEN>: 事前準備でメモしておいたトークン
+- Scratch 組織を作成した際に追加したカスタムアプリケーション `Einstein Platform Services` から同じ API を実行してみましょう。
+- 実行結果を Einstein Playground アプリケーションの画面と見比べて、どこがどこに対応するのか考えてみましょう。
 ---
 
 :point_left:
