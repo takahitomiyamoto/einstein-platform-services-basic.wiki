@@ -38,6 +38,17 @@ Heroku アプリケーションに Einstein アドオンを追加するために
 
 > https://heroku.com/verify
 
+### ヒント
+
+どうしてもクレジットカード情報を入力したくない、あるいはいますぐにわからないというかたは、
+Heroku アカウント取得時に利用したフリーメールアドレスで、Salesforce の Developer edition 環境をこのタイミングで取得してください。
+
+> https://developer.salesforce.com/signup
+
+その後、以下の手順で Einstein Platform のサインアップを完了させてしてください。
+
+> https://trailhead.salesforce.com/ja/content/learn/projects/build-a-cat-rescue-app-that-recognizes-cat-breeds/cat-recognition-app-einstein-platform-account
+
 ## Heroku アプリケーションを作る
 
 ```sh
