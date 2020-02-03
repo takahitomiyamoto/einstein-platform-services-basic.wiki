@@ -26,7 +26,7 @@ heroku -v
 
 たとえば Gmail アドレスであれば、エイリアスを利用すると便利です。
 
-- 【例】 takahito.miyamoto.demo2020@gmail.com → takahito.miyamoto.demo2020 **+heroku0207** @gmail.com
+- 【例】 taro.yamada **+heroku0207** @gmail.com
 
 ## Heroku アプリケーションを作る
 
