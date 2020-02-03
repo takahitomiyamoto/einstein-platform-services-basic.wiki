@@ -26,7 +26,14 @@ heroku -v
 
 たとえば Gmail アドレスであれば、エイリアスを利用すると便利です。
 
-- 【例】 taro.yamada`+heroku0207`@gmail.com
+> 【例】 taro.yamada`+heroku0207`@gmail.com
+
+## クレジットカード情報を登録する
+
+Heroku アプリケーションにEinsteinアドオンを追加するためには、クレジットカード情報の登録が必要です。
+今回は無料の範囲内で利用するため、課金はされません。
+
+> https://heroku.com/verify
 
 ## Heroku アプリケーションを作る
 
