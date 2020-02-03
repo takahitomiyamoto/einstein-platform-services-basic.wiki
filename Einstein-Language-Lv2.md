@@ -10,7 +10,7 @@ Einstein Intent API にはデフォルトのモデルが用意されていない
 
 今回は、Scratch 組織にある既存のサンプルデータから作ってみましょう。
 
-1. [Einstein Platform] アプリケーション > [Language Model Builder] タブをクリックする。
+1. [Einstein Playground] アプリケーション > [Language Model Builder] タブをクリックする。
 1. [Model Type] では `Intent` を選択する。
 1. [Select an Object] では `Case` を選択する。
 1. [What text field you want to classify?] では `Subject` を選択する。
@@ -23,7 +23,7 @@ Einstein Intent API にはデフォルトのモデルが用意されていない
 
 Einstein AI にデータセットを学習させることでモデルが完成します。
 
-1. [Einstein Platform] アプリケーション > [Playground] タブをクリックする。
+1. [Einstein Playground] アプリケーション > [Playground] タブをクリックする。
 1. [Intent] タブ > [1. Dataset and Models] タブ > [Labels] タブをクリックする。
 1. [Train] ボタンをクリックする。
 1. [Models] タブをクリックする。
