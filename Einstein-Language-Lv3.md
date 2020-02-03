@@ -37,7 +37,7 @@ curl -X POST -H "Authorization: Bearer <TOKEN>" -H "Cache-Control: no-cache" -H 
 # 演習問題
 
 - 上記の API をコマンドラインから実行して結果を確認してみましょう。
-  - <TOKEN>: 事前準備でメモしておいたトークン
+  - `<TOKEN>` とは、事前準備でメモしておいたトークンのことです。
 - Scratch 組織を作成した際に追加したカスタムアプリケーション `Einstein Platform Services` から同じ API を実行してみましょう。
 - 実行結果を Einstein Playground アプリケーションの画面と見比べて、どこがどこに対応するのか考えてみましょう。
 ---
