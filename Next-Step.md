@@ -4,6 +4,7 @@ Einstein Platform Services の世界に興味を持ちましたか？
 これからどんどん学んでいきましょう！
 
 ## Trailhead
+
 - [Einstein Champion への道](https://trailhead.salesforce.com/ja/users/takahito0508/trailmixes/road-to-einstein-champion)
   - [人工知能の基本](https://trailhead.salesforce.com/ja/content/learn/modules/ai_basics)
   - [ビジネスのための人工知能](https://trailhead.salesforce.com/ja/content/learn/modules/artificial-intelligence-for-business)
