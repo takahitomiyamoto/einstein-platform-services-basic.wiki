@@ -50,7 +50,7 @@ Einstein Platform Services で利用する予測モデルを簡単に作成で�
 次のコマンドを実行して表示される URL に直接アクセスすると簡単にインストールできるので便利です。
 
 ```sh
-APP_ID=04t0b000001jiGJAAY
+APP_ID=04t0b000001oXOeAAM
 INSTANCE_URL=$(sfdx force:org:display -u EinsteinPlatformServices | grep 'Instance Url')
 echo "${INSTANCE_URL}/packagingSetupUI/ipLanding.app?apvId=${APP_ID}"
 ```
