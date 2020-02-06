@@ -3,7 +3,7 @@
 Einstein Platform Services の世界に興味を持ちましたか？
 これからどんどん学んでいきましょう！
 
-# Official Tutorial
+## Official Tutorial
 
 - [Einstein Vision and Language Model Builder: Getting Started](https://quip.com/XOByAeXyuI21)
 
