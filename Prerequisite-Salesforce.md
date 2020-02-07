@@ -43,7 +43,7 @@ cd einstein-platform-services
 ### リポジトリとの接続を解除
 
 ```sh
-rm .git
+rm -rf .git
 ```
 
 ### Scratch 組織を作成
