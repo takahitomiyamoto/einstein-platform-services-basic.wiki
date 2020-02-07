@@ -40,7 +40,7 @@ git clone https://github.com/takahitomiyamoto/einstein-platform-services.git
 cd einstein-platform-services
 ```
 
-### Gitの接続を解除
+### リポジトリとの接続を解除
 
 ```sh
 rm .git
