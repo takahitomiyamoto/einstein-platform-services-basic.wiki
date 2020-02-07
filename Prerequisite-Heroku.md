@@ -12,7 +12,9 @@ Einstein Platform Services の API をコールするためには、トークン
 ### インストール確認
 
 ```sh
+# バージョンを最新化
 heroku update
+# バージョンを確認
 heroku -v
 ```
 
@@ -52,7 +54,9 @@ Heroku アカウント取得時に利用したフリーメールアドレスで�
 ## Heroku アプリケーションを作る
 
 ```sh
+# Heroku へログイン （パスワードを求められたら間違えずゆっくり入力）
 heroku login
+# Heroku アプリケーションを作成
 heroku create
 ```
 
