@@ -27,7 +27,7 @@ Einstein AI にデータセットを学習させることでモデルが完成�
 1. [Intent] タブ > [1. Dataset and Models] タブ > [Labels] タブをクリックする。
 1. [Train] ボタンをクリックする。
 1. [Models] タブをクリックする。
-1. 1 分ごとに [Refresh Models] ボタンをクリックしつつ、進捗が 100% になるまで待つ。
+1. 数分ごとに [Refresh Models] ボタンをクリックしつつ、進捗が 100% になるまで待つ。
 
 ## Hello, World!!
 
