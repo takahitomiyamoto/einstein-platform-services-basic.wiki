@@ -16,6 +16,7 @@ Einstein Platform Services の API をコールするためには、トークン
 ```sh
 heroku update
 ```
+
 #### バージョンを確認
 
 ```sh
