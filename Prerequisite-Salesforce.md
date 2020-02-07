@@ -28,18 +28,39 @@ Salesforce の無料の開発環境を入手しましょう。
 
 Scratch 組織を作成しましょう。ついでに追加されたカスタムアプリは後ほど使います。
 
+### カスタムアプリのリポジトリをダウンロード
+
 ```sh
-# カスタムアプリのリポジトリをダウンロード
 git clone https://github.com/takahitomiyamoto/einstein-platform-services.git
-# フォルダを移動
+```
+
+### フォルダを移動
+
+```sh
 cd einstein-platform-services
-# Scratch 組織を作成
+```
+
+### Scratch 組織を作成
+
+```sh
 sfdx force:org:create -a EinsteinPlatformServices -d 7 -f config/project-scratch-def.json -s -v DevHub
-# 資源一式をプッシュ
+```
+
+### 資源一式をプッシュ
+
+```sh
 sfdx force:source:push -u EinsteinPlatformServices
-# 権限セットをアサイン
+```
+
+### 権限セットをアサイン
+
+```sh
 sfdx force:user:permset:assign -n Einstein_Platform_Services -u EinsteinPlatformServices
-# Scratch 組織にログイン
+```
+
+### Scratch 組織にログイン
+
+```sh
 sfdx force:org:open -u EinsteinPlatformServices
 ```
 
@@ -55,12 +76,21 @@ Einstein Platform Services で利用する予測モデルを簡単に作成で�
 
 次のコマンドを実行して表示される URL に直接アクセスすると簡単にインストールできるので便利です。
 
+### インストールするアプリのIDをセット
+
 ```sh
-# インストールするアプリのIDをセット
 APP_ID=04t0b000001oXOeAAM
-# インストールURLをセット
+```
+
+### インストールURLをセット
+
+```sh
 INSTANCE_URL=$(sfdx force:org:display -u EinsteinPlatformServices | grep 'Instance Url')
-# インストールするアプリのIDを表示（ブラウザへコピペ）
+```
+
+### インストールするアプリのIDを表示（ブラウザへコピペ）
+
+```sh
 echo "${INSTANCE_URL}/packagingSetupUI/ipLanding.app?apvId=${APP_ID}"
 ```
 
