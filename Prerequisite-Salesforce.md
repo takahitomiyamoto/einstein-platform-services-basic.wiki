@@ -28,6 +28,15 @@ Salesforce の無料の開発環境を入手しましょう。
 
 Scratch 組織を作成しましょう。ついでに追加されたカスタムアプリは後ほど使います。
 
+### Git のバージョンを確認
+
+```sh
+git --version
+```
+
+- もしエラーが出た場合は、Gitをインストールしてください。 
+  - Windows の場合、[こちら](https://github.com/git-for-windows/git/releases/latest)
+
 ### カスタムアプリのリポジトリをダウンロード
 
 ```sh
