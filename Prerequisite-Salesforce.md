@@ -97,6 +97,8 @@ Einstein Platform Services で利用する予測モデルを簡単に作成で�
 APP_ID=04t0b000001oXOeAAM
 ```
 
+- Windows を利用していてこのコマンドでエラーが出る場合は、Git Bashを起動して試してください。
+
 ### インストール URL をセット
 
 ```sh
