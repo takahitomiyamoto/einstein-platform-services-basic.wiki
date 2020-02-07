@@ -70,7 +70,7 @@ sfdx force:user:permset:assign -n Einstein_Platform_Services -u EinsteinPlatform
 sfdx force:org:open -u EinsteinPlatformServices
 ```
 
-### Einstein Platform Service App
+### Einstein Platform Services App
 
 ![my app](https://raw.githubusercontent.com/takahitomiyamoto/einstein-platform-services-basic/master/asset/app_image.png)
 
