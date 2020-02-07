@@ -3,6 +3,10 @@
 Einstein Platform Services の世界に興味を持ちましたか？
 これからどんどん学んでいきましょう！
 
+## Official Tutorial
+
+- [Einstein Vision and Language Model Builder: Getting Started](https://quip.com/XOByAeXyuI21)
+
 ## Trailhead
 
 - [Einstein Champion への道](https://trailhead.salesforce.com/ja/users/takahito0508/trailmixes/road-to-einstein-champion)

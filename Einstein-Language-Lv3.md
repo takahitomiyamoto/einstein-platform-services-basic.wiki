@@ -26,6 +26,14 @@ curl -X GET -H "Authorization: Bearer <TOKEN>" -H "Cache-Control: no-cache" http
 
 > https://metamind.readme.io/docs/get-a-lang-dataset
 
+### 特定のデータセットから作成したモデルの一覧を取得する
+
+```sh
+curl -X GET -H "Authorization: Bearer <TOKEN>" -H "Cache-Control: no-cache" https://api.einstein.ai/v2/language/datasets/<DATASET_ID>/models
+```
+
+> https://metamind.readme.io/docs/get-all-lang-models
+
 ### 予測結果を取得する
 
 ```sh
@@ -38,7 +46,11 @@ curl -X POST -H "Authorization: Bearer <TOKEN>" -H "Cache-Control: no-cache" -H 
 
 - 上記の API をコマンドラインから実行して結果を確認してみましょう。
   - `<TOKEN>` とは、事前準備でメモしておいたトークンのことです。
+  - `<DATASET_ID>` とは、データセット一覧から取得できるデータセット ID （数字）のことです。
+  - `<MODEL_ID>` とは、モデル一覧から取得できるモデル ID （文字列）のことです。
+- そのモデルが Sentiment API 用なのか、Intent API 用なのかを実行結果から判断するには、どこを見ればよいですか？
 - Scratch 組織を作成した際に追加したカスタムアプリケーション `Einstein Platform Services` から同じ API を実行してみましょう。
+  - エラーが発生する場合は、パラメータが不足している可能性があります。開発者ドキュメントを参照し、適切なパラメータを設定してみましょう。
 - 実行結果を Einstein Playground アプリケーションの画面と見比べて、どこがどこに対応するのか考えてみましょう。
 ---
 
