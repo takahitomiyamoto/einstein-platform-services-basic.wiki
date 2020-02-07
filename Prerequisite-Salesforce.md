@@ -91,7 +91,7 @@ INSTANCE_URL=$(sfdx force:org:display -u EinsteinPlatformServices | grep 'Instan
 ### インストールするアプリのIDを表示（ブラウザへコピペ）
 
 ```sh
-echo "${INSTANCE_URL}/packagingSetupUI/ipLanding.app?apvId=${APP_ID}"
+echo "${INSTANCE_URL}packagingSetupUI/ipLanding.app?apvId=${APP_ID}"
 ```
 
 1. 作成した Scratch 組織の画面を開いたまま、別タブを開き、この URL にアクセスする。
