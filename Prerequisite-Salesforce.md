@@ -39,7 +39,7 @@ sfdx force:org:open -u EinsteinPlatformServices
 
 ### Einstein Platform Service App
 
-![my app](https://raw.githubusercontent.com/takahitomiyamoto/einstein-platform-services-basic/master/asset/screenshot_app.png)
+![my app](https://raw.githubusercontent.com/takahitomiyamoto/einstein-platform-services-basic/master/asset/app_image.png)
 
 ## Einstein Vision and Language Model Builder をインストールする
 
