@@ -94,7 +94,8 @@ Einstein Platform Services で利用する予測モデルを簡単に作成で�
 ### インストールするアプリの ID をセット
 
 ```sh
-APP_ID=04t0b000001oXOeAAM
+# Winter '21
+APP_ID=04t0b000001jm1xAAA
 ```
 
 - Windows を利用していてこのコマンドでエラーが出る場合は、Git Bashを起動して試してください。
